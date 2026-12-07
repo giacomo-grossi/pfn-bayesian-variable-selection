@@ -1,7 +1,7 @@
 # PFN for Bayesian Variable Selection
 
 Code of the M.Sc. thesis *Amortized Bayesian Variable Selection with Prior-Data Fitted Networks*
-(Giacomo Grossi, University of Florence and Rice University, 2026; advisor Prof. Meng Li). The thesis is in [`docs/thesis.pdf`](docs/thesis.pdf).
+(advisor Prof. Meng Li).
 
 This project presents a prior-data fitted network designed to return, for every covariate, the
 **posterior inclusion probability** in sparse nonlinear regression. Trained once on data sets simulated from a meta-prior, the network processes a new data set in a
